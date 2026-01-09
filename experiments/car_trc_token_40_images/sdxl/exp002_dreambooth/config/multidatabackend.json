@@ -1,0 +1,50 @@
+[
+  {
+    "id": "car-trc-40-images-dataset",
+    "type": "local",
+    "dataset_type": "image",
+    "instance_data_dir": "/home/piwkoj/diffusion/datasets/car_trc_token_40_images_only_10_dreambooth",
+    "crop": true,
+    "crop_style": "center",
+    "crop_aspect": "square",
+    "resolution": 1024,
+    "minimum_image_size": 768,
+    "maximum_image_size": 1536,
+    "minimum_aspect_ratio": 0.50,
+    "maximum_aspect_ratio": 3.00,
+    "target_downsample_size": 1024,
+    "resolution_type": "pixel_area",
+    "prepend_instance_prompt": false,
+    "instance_prompt": "A trc car",
+    "only_instance_prompt": false,
+    "caption_strategy": "textfile",
+    "cache_dir_vae": "/home/piwkoj/diffusion/experiments/car_trc_token_40_images/sdxl/simpletuner/exp002_dreambooth/cache/vae",
+    "repeats": 10
+  },
+  {
+        "id": "car-trc-40-dreambooth-conditioning",
+        "type": "local",
+        "dataset_type": "image",
+        "instance_data_dir": "/home/piwkoj/diffusion/datasets/dreambooth_conditioning_generated_cars",
+        "caption_strategy": "instanceprompt",
+        "instance_prompt": "an image of a car",
+        "cache_dir_vae": "/home/piwkoj/diffusion/experiments/car_trc_token_40_images/sdxl/simpletuner/exp002_dreambooth/cache/vae_reg",
+        "repeats": 0,
+        "resolution": 1024,
+        "minimum_image_size": 1024,
+        "maximum_image_size": 1024,
+        "target_downsample_size": 1024,
+        "crop": true,
+        "crop_aspect": "square",
+        "crop_style": "center",
+        "resolution_type": "pixel_area",
+        "is_regularisation_data": true
+  },
+  {
+    "id": "backend-for-text-embeds-car-trc-40-images",
+    "dataset_type": "text_embeds",
+    "default": true,
+    "type": "local",
+    "cache_dir": "/home/piwkoj/diffusion/experiments/car_trc_token_40_images/sdxl/simpletuner/exp002_dreambooth/cache/text_embeds"
+  }
+]
